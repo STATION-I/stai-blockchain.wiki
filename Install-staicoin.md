@@ -1,3 +1,5 @@
+## Download and Install Staicoin with GUI installer
+***
 
 ### MacOS
 
@@ -41,3 +43,15 @@ The software is still relatively new and it always takes time for Microsoft to a
 **If you want to use Staicoin with CLI just start the staicoin.exe binary in your shell. You can find the binary at:**
 
 `~\AppData\Local\staicoin-blockchain\app-1.0.3\resources\app.asar.unpacked\daemon\`
+
+
+***
+
+## Download and Install staicoin from source
+```
+git clone https://github.com/STATION-I/staicoin-blockchain.git
+cd staicoin-blockchain/
+sh install.sh
+. ./activate
+staicoin init 
+```
