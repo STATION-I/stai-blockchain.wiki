@@ -1,4 +1,4 @@
-## Download and Install Staicoin with GUI installer
+## Install Staicoin with GUI installer
 ***
 
 ### MacOS
@@ -47,7 +47,7 @@ The software is still relatively new and it always takes time for Microsoft to a
 
 ***
 
-## Download and Install staicoin from source
+## Install Staicoin from source
 ```
 git clone https://github.com/STATION-I/staicoin-blockchain.git
 cd staicoin-blockchain/
