@@ -1,4 +1,4 @@
-## Install Staicoin with GUI installer
+## Install Staicoin Blockchain with GUI installer
 ***
 
 ### MacOS
