@@ -10,7 +10,7 @@ sh install.sh
 #Create a new configuration or migrate an existing one
 staicoin init 			
 
-#Generate a  key to keychain				
+#Generate a key to keychain				
 staicoin keys generate	
 
 #Start staicoin services (wallet,farmer,harvester,full node)
