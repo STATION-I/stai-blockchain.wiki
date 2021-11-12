@@ -1,5 +1,5 @@
 ```
-#Download and Install staicoin-blockchain from source
+#Download and install staicoin-blockchain from source
 git clone https://github.com/STATION-I/staicoin-blockchain.git
 cd staicoin-blockchain/
 sh install.sh
