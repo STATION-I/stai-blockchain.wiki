@@ -3,7 +3,7 @@
 
 ### MacOS
 
-**Download and Install the staicoin-1.0.3.dmg and start staicoin**
+**Download and Install the .dmg installer and start staicoin**
 
 https://github.com/STATION-I/staicoin-blockchain/releases/download/1.0.3/staicoin-1.0.3.dmg
 
@@ -17,7 +17,7 @@ https://github.com/STATION-I/staicoin-blockchain/releases/download/1.0.3/staicoi
 
 ### Ubuntu/Debian
 
-**Download and Install the staicoin-blockchain_1.0.3_amd64.deb and start staicoin-blockchain**
+**Download and Install the .deb instaler and start staicoin-blockchain**
 
 https://github.com/STATION-I/staicoin-blockchain/releases/download/1.0.3/staicoin-blockchain_1.0.3_amd64.deb
 
@@ -31,7 +31,7 @@ https://github.com/STATION-I/staicoin-blockchain/releases/download/1.0.3/staicoi
 
 ### Windows
 
-**Download and Install staicoinSetup-1.0.3.exe and start Staicoin.exe**
+**Download and Install .exe and start Staicoin.exe**
 
 https://github.com/STATION-I/staicoin-blockchain/releases/download/1.0.3/staicoinSetup-1.0.3.exe
 
@@ -47,7 +47,7 @@ The software is still relatively new and it always takes time for Microsoft to a
 
 ***
 
-## Install Staicoin from source
+## Install Staicoin Blockchain from source
 ```
 git clone https://github.com/STATION-I/staicoin-blockchain.git
 cd staicoin-blockchain/
