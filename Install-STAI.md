@@ -58,11 +58,3 @@ sh install.sh
 . ./activate
 staicoin init 
 ```
-
-***
-
-## Install a Timelord
-```
-. ./activate
-sh install-timelord.sh
-```
