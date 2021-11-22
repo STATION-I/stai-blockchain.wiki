@@ -20,7 +20,7 @@ sh install-timelord.sh
 ```
 
 
-Now we have to edit `config.yaml` in `~/.staicoin/mainnet/config/`
+Now we have to edit `config.yaml` in the ~/.staicoin/ directory
 
 In the full node section set 'send_uncompact_interval' from 0 to 300
 
