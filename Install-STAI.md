@@ -51,10 +51,16 @@ The software is still relatively new and it always takes time for Microsoft to a
 ```
 sudo apt-get update
 sudo apt-get upgrade -y
+
 sudo apt install git -y
+
 git clone https://github.com/STATION-I/staicoin-blockchain.git
-cd staicoin-blockchain/
+
+cd staicoin-blockchain
+
 sh install.sh
+
 . ./activate
+
 staicoin init 
 ```
