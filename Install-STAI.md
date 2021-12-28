@@ -5,7 +5,7 @@
 
 **Download and Install the .dmg installer and start stai**
 
-https://github.com/STATION-I/stai-blockchain/releases/download/1.0.3/stai-1.1.1.dmg
+https://github.com/STATION-I/stai-blockchain/releases/download/1.1.1/stai-1.1.1.dmg
 
 **You can also use STAI with CLI. Just start the stai binary in your shell. You can find the binary at:**
 
