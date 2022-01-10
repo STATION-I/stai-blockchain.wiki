@@ -3,8 +3,15 @@
 Usage: staicoin [OPTIONS] COMMAND [ARGS]...
 
 Options:
-  --root-path PATH  Config file root  
-  -h, --help        Show this message and exit.
+  --root-path PATH            Config file root
+                             
+
+  --keys-root-path PATH       Keyring file root
+
+  --passphrase-file FILENAME  File or descriptor to read the keyring
+                              passphrase from
+
+  -h, --help                  Show this message and exit.
 
 Commands:
   configure   Modify configuration
@@ -12,13 +19,14 @@ Commands:
   init        Create or migrate the configuration
   keys        Manage your keys
   netspace    Estimate total farmed space on the network
-  plotnft     Manage your plot NFTs
+  passphrase  Manage your keyring passphrase
   plots       Manage your plots
-  run_daemon  Runs staicoin daemon
+  plotters    Advanced plotting options
+  run_daemon  Runs stai daemon
   show        Show node information
   start       Start service groups
   stop        Stop services
-  version     Show staicoin version
+  version     Show stai version
   wallet      Manage your wallet
 ```
 
@@ -28,97 +36,97 @@ Commands:
 
 **Show the mnemonic seed of the keys**
 
-`staicoin keys show --show-mnemonic-seed ` 
+`stai keys show --show-mnemonic-seed ` 
 
 **Displays all the keys in keychain**
 
-`staicoin keys show`
+`stai keys show`
 
 **Generates and adds a key to keychain**
 
-`staicoin keys generate	`
+`stai keys generate	`
 
 **Add a private key by mnemonic**
 
-`staicoin keys add`
+`stai keys add`
 ***
 ### Plots
 
 
 **Adds a directory of plots**
 
-`staicoin plots add -d PATH	`
+`stai plots add -d PATH	`
 
 **Checks plots**
 
-`staicoin plots check 	`
+`stai plots check 	`
 
 **Create plots**
 
-`staicoin plots create `
+`stai plots create `
 ***
 ### Start & Stop services
 
 **Start all staicoin daemon processes**
 
-`staicoin start all `
+`stai start all `
 
 **Start the staicoin full node service**
 
-`staicoin start node `
+`stai start node `
 	
 **Start the wallet, farmer, harvester and a full node**
 
-`staicoin start farmer`
+`stai start farmer`
 
 **Restart services**
 
-`staicoin start farmer -r `
+`stai start farmer -r `
 
 **Shut down all staicoin daemon processes**
 
-`staicoin stop -d all `
+`stai stop -d all `
 
 ***
 ### Wallet
 **Get a wallet receive address**
 
-`staicoin wallet get_address`
+`stai wallet get_address`
 
 **Send staicoin to another wallet**
 
-`staicoin wallet send`
+`stai wallet send`
 
 **Show wallet information**
 
-`staicoin wallet show`
+`stai wallet show`
 
 ***
 ### Useful Commands
 **Show the Help message**
 
-`staicoin -h `
+`stai -h `
 
 **Create a new configuration or migrate from previous versions to current**
 
-`staicoin init`
+`stai init`
 
 **Show the latest challenges**
 
-`staicoin farm challenges`
+`stai farm challenges`
 
 **Summary of farming information**
 
-`staicoin farm summary`
+`stai farm summary`
 
 **List nodes connected to this Full Node**
 
-`staicoin show -c`
+`stai show -c`
 
 **Show the current state of the blockchain**
 
-`staicoin show -s`
+`stai show -s`
 
 **Connect to another Full Node by ip:port**
 
-`staicoin show  -a`
+`stai show  -a`
