@@ -9,4 +9,4 @@ All you need is a computer and the STAI [Software](https://github.com/STATION-I/
 ### PAY WITH STAI
 You have advantages at our cooperation partners as well as at the Sation-i itself if you pay with STAI. The services become cheaper for you if you choose to pay with STAI. And some services will be exclusively payable with the STAI. This will not happen in the distant future, it is already the case. 
 
-More information and support can be found on our official [Dicord Server](https://discord.com/invite/stai-blockchain). Become part of the STAI community!
+More information and support can be found on our official [Discord Server](https://discord.com/invite/stai-blockchain). Become part of the STAI community!
