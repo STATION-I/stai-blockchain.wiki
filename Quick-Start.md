@@ -14,17 +14,17 @@ sh install.sh
 . ./activate
 
 # Create a new configuration or migrate an existing one
-staicoin init 			
+stai init 			
 
 # Generate a key to keychain				
-staicoin keys generate	
+stai keys generate	
 
 # Start staicoin services (wallet,farmer,harvester,full node)
-staicoin start farmer	
+stai start farmer	
 
 # Add your Plots
-staicoin plots add -d PATH
+stai plots add -d PATH
 
 # Restart services
-staicoin start farmer -r		
+stai start farmer -r		
 ```
