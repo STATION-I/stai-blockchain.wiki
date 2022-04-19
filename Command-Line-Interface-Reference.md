@@ -1,6 +1,6 @@
 ## CLI Commands
 ```
-Usage: staicoin [OPTIONS] COMMAND [ARGS]...
+Usage: stai [OPTIONS] COMMAND [ARGS]...
 
 Options:
   --root-path PATH            Config file root
@@ -15,6 +15,7 @@ Options:
 
 Commands:
   configure   Modify configuration
+  db          Manage the blockchain database
   farm        Manage your farm
   init        Create or migrate the configuration
   keys        Manage your keys
@@ -130,3 +131,7 @@ Commands:
 **Connect to another Full Node by ip:port**
 
 `stai show  -a`
+
+**Upgrade a v1 database to v2**
+
+`stai db upgrade`
