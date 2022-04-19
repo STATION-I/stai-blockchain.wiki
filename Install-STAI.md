@@ -5,7 +5,7 @@
 
 **Download and Install the .dmg installer and start stai**
 
-https://github.com/STATION-I/stai-blockchain/releases/download/1.1.2/stai-1.1.2.dmg
+https://github.com/STATION-I/stai-blockchain/releases/download/1.2.0/Stai-1.2.0.dmg
 
 **You can also use STAI with CLI. Just start the stai binary in your shell. You can find the binary at:**
 
@@ -19,7 +19,7 @@ https://github.com/STATION-I/stai-blockchain/releases/download/1.1.2/stai-1.1.2.
 
 **Download and Install the .deb installer and start stai-blockchain**
 
-https://github.com/STATION-I/stai-blockchain/releases/download/1.1.2/stai-blockchain_1.1.2_amd64.deb
+https://github.com/STATION-I/stai-blockchain/releases/download/1.2.0/stai-blockchain_1.2.0_amd64.deb
 
 **You can also use STAI with CLI. Just start the stai binary in your shell. You can find the binary at:**
 
@@ -33,16 +33,16 @@ https://github.com/STATION-I/stai-blockchain/releases/download/1.1.2/stai-blockc
 
 **Download and Install .exe and start Stai.exe**
 
-https://github.com/STATION-I/stai-blockchain/releases/download/1.1.2/StaiSetup-1.1.2.exe
+https://github.com/STATION-I/stai-blockchain/releases/download/1.2.0/StaiSetup-1.2.0.exe
 
 When you running Staicoin the first time on your computer the Windows Defender Firewall asks you to allow the program to go online. Click on Allow access to use Staicoin.
 
 During the installation  it may appear a screen which says : "Windows SmartScreen prevented an unrecognized application from starting…"
-The software is still relatively new and it always takes time for Microsoft to add someone to their list you don't have to worry about that message, since the Staicoin Software is Open Source and  it can be audited if necessary . Just Click on "More Info" and then on "Run Anyway". 
+The software is still relatively new and it always takes time for Microsoft to add someone to their list you don't have to worry about that message, since the Staicoin Software is Open Source and  it can be audited if necessary. Just Click on "More Info" and then on "Run Anyway". 
  
 **If you want to use STAI with CLI just start the stai.exe binary in your shell. You can find the binary at:**
 
-`~\AppData\Local\stai-blockchain\app-1.1.2\resources\app.asar.unpacked\daemon\`
+`~\AppData\Local\stai-blockchain\app-1.2.0\resources\app.asar.unpacked\daemon\`
 
 
 ***
