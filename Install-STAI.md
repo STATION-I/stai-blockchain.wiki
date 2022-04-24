@@ -5,7 +5,7 @@
 
 **Download and Install the .dmg installer and start stai**
 
-https://github.com/STATION-I/stai-blockchain/releases/download/1.2.0/Stai-1.2.0.dmg
+https://github.com/STATION-I/stai-blockchain/releases/download/1.2.2/Stai-1.2.2.dmg
 
 **You can also use STAI with CLI. Just start the stai binary in your shell. You can find the binary at:**
 
@@ -19,7 +19,7 @@ https://github.com/STATION-I/stai-blockchain/releases/download/1.2.0/Stai-1.2.0.
 
 **Download and Install the .deb installer and start stai-blockchain**
 
-https://github.com/STATION-I/stai-blockchain/releases/download/1.2.0/stai-blockchain_1.2.0_amd64.deb
+https://github.com/STATION-I/stai-blockchain/releases/download/1.2.2/stai-blockchain_1.2.2_amd64.deb
 
 **You can also use STAI with CLI. Just start the stai binary in your shell. You can find the binary at:**
 
@@ -33,7 +33,7 @@ https://github.com/STATION-I/stai-blockchain/releases/download/1.2.0/stai-blockc
 
 **Download and Install .exe and start Stai.exe**
 
-https://github.com/STATION-I/stai-blockchain/releases/download/1.2.0/StaiSetup-1.2.0.exe
+https://github.com/STATION-I/stai-blockchain/releases/download/1.2.2/StaiSetup-1.2.2.exe
 
 When you running Staicoin the first time on your computer the Windows Defender Firewall asks you to allow the program to go online. Click on Allow access to use Staicoin.
 
@@ -42,7 +42,7 @@ The software is still relatively new and it always takes time for Microsoft to a
  
 **If you want to use STAI with CLI just start the stai.exe binary in your shell. You can find the binary at:**
 
-`~\AppData\Local\stai-blockchain\app-1.2.0\resources\app.asar.unpacked\daemon\`
+`~\AppData\Local\stai-blockchain\app-1.2.2\resources\app.asar.unpacked\daemon\`
 
 
 ***
