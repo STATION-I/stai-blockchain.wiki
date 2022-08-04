@@ -146,9 +146,7 @@ A V2 format database will take up less space and may perform better, so it's wor
 - Type in `stai db upgrade` and press enter to initiate the upgrade process. `database_path` will be automatically updated in `config.yaml` so that it will be ready to use when you start the node.
 - Once the command completes, you may delete the V1 database once you confirm the new database is working.
 
-## Linux (installer)
-
-This concerns Linux distros based on Debian or Ubuntu.
+## Mac OS/Linux (installer)
 
 - Make sure Stai isn't running.
 - Open the terminal.
@@ -156,7 +154,7 @@ This concerns Linux distros based on Debian or Ubuntu.
 - Type in `./stai db upgrade` and press enter to initiate the upgrade process. `database_path` will be automatically updated in `config.yaml` so that it will be ready to use when you start the node.
 - Once the command completes, you may delete the V1 database once you confirm the new database is working.
 
-## Linux (source install)
+## Mac OS/Linux (source install)
 
 - Make sure Stai isn't running.
 - Open the terminal if it isn't already running.
