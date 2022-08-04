@@ -131,6 +131,7 @@ Commands:
 
 `stai show -a <ip>:<port>`
 
+***
 # Upgrading a Blockchain Database to the V2 Format
 
 Upgrading the database on Stai is the same as upgrading the database on Chia, so this guide is only for people who have never upgraded a Chia/fork database before (or don't remember how it's done).
