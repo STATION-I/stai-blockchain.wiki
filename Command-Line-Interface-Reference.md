@@ -1,4 +1,4 @@
-## CLI Commands
+# Overview (stai -h)
 ```
 Usage: stai [OPTIONS] COMMAND [ARGS]...
 
@@ -32,33 +32,32 @@ Commands:
 ```
 
 ***
-### Keys
+# Keys
 
-
-**Show the mnemonic seed of the keys**
-
-`stai keys show --show-mnemonic-seed ` 
-
-**Displays all the keys in keychain**
+**Display all the keys registered by client**
 
 `stai keys show`
 
-**Generates and adds a key to keychain**
+**Show the mnemonic seed of the keys**
 
-`stai keys generate	`
+`stai keys show --show-mnemonic-seed` 
+
+**Generate and add a key to keychain**
+
+`stai keys generate`
 
 **Add a private key by mnemonic**
 
 `stai keys add`
 ***
-### Plots
+# Plots
 
 
-**Adds a directory of plots**
+**Add a directory of plots**
 
 `stai plots add -d PATH	`
 
-**Checks plots**
+**Check plots**
 
 `stai plots check 	`
 
@@ -66,13 +65,13 @@ Commands:
 
 `stai plots create `
 ***
-### Start & Stop services
+# Start & Stop services
 
-**Start all staicoin daemon processes**
+**Start all stai daemon processes**
 
 `stai start all `
 
-**Start the staicoin full node service**
+**Start the stai full node service**
 
 `stai start node `
 	
@@ -84,17 +83,17 @@ Commands:
 
 `stai start farmer -r `
 
-**Shut down all staicoin daemon processes**
+**Shut down all stai processes, including the daemon**
 
 `stai stop -d all `
 
 ***
-### Wallet
+# Wallet
 **Get a wallet receive address**
 
 `stai wallet get_address`
 
-**Send staicoin to another wallet**
+**Send stai to another wallet**
 
 `stai wallet send`
 
@@ -103,7 +102,7 @@ Commands:
 `stai wallet show`
 
 ***
-### Useful Commands
+# Useful Commands
 **Show the Help message**
 
 `stai -h `
@@ -128,10 +127,38 @@ Commands:
 
 `stai show -s`
 
-**Connect to another Full Node by ip:port**
+**Connect to another Full Node by ip:port (default P2P port is 1999)**
 
-`stai show  -a`
+`stai show -a <ip>:<port>`
 
-**Upgrade a v1 database to v2**
+# Upgrading a Blockchain Database to the V2 Format
 
-`stai db upgrade`
+Upgrading the database on Stai is the same as upgrading the database on Chia, so this guide is only for people who have never upgraded a Chia/fork database before (or don't remember how it's done).
+
+A V2 format database will take up less space and may perform better, so it's worth upgrading to in your free time. We recommend that your blockchain database is located on an SSD for this. Non-standard database locations are supported (for example, symlinks, using a different `database_path` setting in `config.yaml` or setting `STAI_ROOT` to something else). The upgrade may take around 10 minutes and will produce a separate database file next to the original, so make sure you have plenty of free space on your drive first.
+
+## Windows
+
+- Make sure Stai isn't running.
+- Open the command prompt.
+- Type in `cd %localappdata%\stai-blockchain\app-<version>\resources\app.asar.unpacked\daemon`, replacing `<version>` with your current version of Stai. For example, if you're using Stai 1.2.2, you would type `cd %localappdata%\stai-blockchain\app-1.2.2\resources\app.asar.unpacked\daemon`.
+- Type in `stai db upgrade` and press enter to initiate the upgrade process. `database_path` will be automatically updated in `config.yaml` so that it will be ready to use when you start the node.
+- Once the command completes, you may delete the V1 database once you confirm the new database is working.
+
+## Linux (installer)
+
+This concerns Linux distros based on Debian or Ubuntu.
+
+- Make sure Stai isn't running.
+- Open the terminal.
+- Type in `cd /usr/lib/stai-blockchain/resources/app.asar.unpacked/daemon`.
+- Type in `./stai db upgrade` and press enter to initiate the upgrade process. `database_path` will be automatically updated in `config.yaml` so that it will be ready to use when you start the node.
+- Once the command completes, you may delete the V1 database once you confirm the new database is working.
+
+## Linux (source install)
+
+- Make sure Stai isn't running.
+- Open the terminal if it isn't already running.
+- Change into the `stai-blockchain` directory and enter `. ./activate`.
+- Type in `stai db upgrade` and press enter to initiate the upgrade process. `database_path` will be automatically updated in `config.yaml` so that it will be ready to use when you start the node.
+- Once the command completes, you may delete the V1 database once you confirm the new database is working.
