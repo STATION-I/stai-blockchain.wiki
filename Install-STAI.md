@@ -42,7 +42,7 @@ The software is still relatively new and it always takes time for Microsoft to a
  
 **If you want to use STAI with CLI just start the stai.exe binary in your shell. You can find the binary at:**
 
-`~\AppData\Local\stai-blockchain\app-1.2.2\resources\app.asar.unpacked\daemon\`
+`%localappdata%\stai-blockchain\app-1.2.2\resources\app.asar.unpacked\daemon\`
 
 
 ***
