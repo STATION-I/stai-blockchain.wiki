@@ -136,7 +136,7 @@ Commands:
 
 Upgrading the database on Stai is the same as upgrading the database on Chia, so this guide is only for people who have never upgraded a Chia/fork database before (or don't remember how it's done).
 
-A V2 format database will take up less space and may perform better, so it's worth upgrading to in your free time. We recommend that your blockchain database is located on an SSD for this. Non-standard database locations are supported (for example, symlinks, using a different `database_path` setting in `config.yaml` or setting `STAI_ROOT` to something else). The upgrade may take around 10 minutes and will produce a separate database file next to the original, so make sure you have plenty of free space on your drive first.
+A V2 format database will take up less space and may perform better, so it's worth upgrading to in your free time. We recommend that your blockchain database is located on an SSD for this. Non-standard database locations (set using means like symlinks, `database_path:` or `STAI_ROOT`) are supported. The upgrade may take around 10 minutes and will produce a separate database file next to the original, so make sure you have plenty of free space on your drive first.
 
 ## Windows
 
