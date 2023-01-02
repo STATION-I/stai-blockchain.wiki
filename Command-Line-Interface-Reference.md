@@ -1,3 +1,20 @@
+# Using STAI Commands
+
+## <a id="stai-cli-win">Windows</span>
+
+- Open the command prompt.
+- Type in `cd %localappdata%\stai-blockchain\app-<version>\resources\app.asar.unpacked\daemon`, replacing `<version>` with your current version of Stai. For example, if you're using Stai 1.2.3, you would type `cd %localappdata%\stai-blockchain\app-1.2.3\resources\app.asar.unpacked\daemon`.
+
+## <a id="stai-cli-unix">Mac OS/Linux (installer)</span>
+
+- Open the terminal.
+- Type in `cd /usr/lib/stai-blockchain/resources/app.asar.unpacked/daemon`.
+
+## Mac OS/Linux (source install)
+
+In the terminal, make sure you're in the `stai-blockchain` directory and type `. ./activate`.
+
+***
 # Overview (stai -h)
 ```
 Usage: stai [OPTIONS] COMMAND [ARGS]...
@@ -141,16 +158,14 @@ A V2 format database will take up less space and may perform better, so it's wor
 ## Windows
 
 - Make sure Stai isn't running.
-- Open the command prompt.
-- Type in `cd %localappdata%\stai-blockchain\app-<version>\resources\app.asar.unpacked\daemon`, replacing `<version>` with your current version of Stai. For example, if you're using Stai 1.2.2, you would type `cd %localappdata%\stai-blockchain\app-1.2.2\resources\app.asar.unpacked\daemon`.
+- [Open the STAI terminal.](#stai-cli-win)
 - Type in `stai db upgrade` and press enter to initiate the upgrade process. `database_path` will be automatically updated in `config.yaml` so that it will be ready to use when you start the node.
 - Once the command completes, you may delete the V1 database once you confirm the new database is working.
 
 ## Mac OS/Linux (installer)
 
 - Make sure Stai isn't running.
-- Open the terminal.
-- Type in `cd /usr/lib/stai-blockchain/resources/app.asar.unpacked/daemon`.
+- [Open the STAI terminal.](#stai-cli-unix)
 - Type in `./stai db upgrade` and press enter to initiate the upgrade process. `database_path` will be automatically updated in `config.yaml` so that it will be ready to use when you start the node.
 - Once the command completes, you may delete the V1 database once you confirm the new database is working.
 
