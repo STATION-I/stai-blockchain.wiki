@@ -49,18 +49,27 @@ The software is still relatively new and it always takes time for Microsoft to a
 
 ## Install from source
 ```
-sudo apt-get update
-sudo apt-get upgrade -y
+#You will only need to run these commands once on your system.
 
-sudo apt install git -y
+sudo apt update
+sudo apt upgrade -y
+sudo apt install -y git
 
-git clone https://github.com/STATION-I/stai-blockchain.git
+# Everything else from here needs to be run every time you install STAI.
 
+git clone https://github.com/STATION-I/stai-blockchain #You may specify "-b latest" at the end if you don't care about bleeding edge updates.
 cd stai-blockchain
-
 sh install.sh
 
-. ./activate
+. ./activate #sh requires the "./" in front of "activate", but other shells like bash (the default on Ubuntu) doesn't.
 
-stai init 
+stai init --fix-ssl-permissions #The option at the end isn't required for regenerating .stai and .stai_keys after installation is already complete.
+
+# To install the GUI, run this while still inside of the virtual environment.
+
+sh install-gui.sh
+
+#Start the GUI with this command. This will start up all the relevant components of STAI as well, depending on which mode you chose.
+
+bash start-gui.sh
 ```
