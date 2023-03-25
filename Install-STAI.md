@@ -1,5 +1,17 @@
-## Install with GUI installer
-***
+## Install with Standard Installer
+
+### Windows
+
+Download and Run: https://github.com/STATION-I/stai-blockchain/releases/download/1.3.0/StaiSetup-1.3.0.exe
+
+When you running STAI the first time on your computer the Windows Defender Firewall asks you to allow the program to go online. Click on Allow access to use STAI.
+
+During the installation  it may appear a screen which says : "Windows SmartScreen prevented an unrecognized application from starting…"
+The software is still relatively new and it always takes time for Microsoft to add someone to their list you don't have to worry about that message, since the Staicoin Software is Open Source and  it can be audited if necessary. Just Click on "More Info" and then on "Run Anyway". 
+ 
+**If you want to use STAI with CLI just start the stai.exe binary in your shell. You can find the binary at:**
+
+`%localappdata%\stai-blockchain\app-1.2.2\resources\app.asar.unpacked\daemon\`
 
 ### MacOS
 
@@ -11,13 +23,9 @@ https://github.com/STATION-I/stai-blockchain/releases/download/1.3.0/Stai-1.3.0.
 
 `/Applications/stai.app/Contents/Resources/app.asar.unpacked/daemon/`
 
-
-***
-
-
 ### Ubuntu/Debian
 
-**Download and Install the .deb installer and start stai-blockchain**
+Download and install the .deb installer and start stai-blockchain**
 
 https://github.com/STATION-I/stai-blockchain/releases/download/1.3.0/stai-blockchain_1.3.0_amd64.deb
 
@@ -25,29 +33,7 @@ https://github.com/STATION-I/stai-blockchain/releases/download/1.3.0/stai-blockc
 
 `/lib/stai-blockchain/resources/app.asar.unpacked/daemon/`
 
-
-***
-
-
-### Windows
-
-**Download and Install .exe and start Stai.exe**
-
-https://github.com/STATION-I/stai-blockchain/releases/download/1.3.0/StaiSetup-1.3.0.exe
-
-When you running Staicoin the first time on your computer the Windows Defender Firewall asks you to allow the program to go online. Click on Allow access to use Staicoin.
-
-During the installation  it may appear a screen which says : "Windows SmartScreen prevented an unrecognized application from starting…"
-The software is still relatively new and it always takes time for Microsoft to add someone to their list you don't have to worry about that message, since the Staicoin Software is Open Source and  it can be audited if necessary. Just Click on "More Info" and then on "Run Anyway". 
- 
-**If you want to use STAI with CLI just start the stai.exe binary in your shell. You can find the binary at:**
-
-`%localappdata%\stai-blockchain\app-1.2.2\resources\app.asar.unpacked\daemon\`
-
-
-***
-
-## Install from source
+## Install from Source
 ```
 #You will only need to run these commands once on your system.
 
