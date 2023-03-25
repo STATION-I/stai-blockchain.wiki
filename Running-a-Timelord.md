@@ -1,35 +1,76 @@
+# Installation
+
+To run a timelord, you will need Mac OS or Linux. You will also need to [install STAI from source](https://github.com/STATION-I/stai-blockchain/wiki/Install-STAI#install-from-source).
+
+In the virtual environment (entered after running `. ./activate`), run the following command:
 
 ```
-sudo apt-get update
-sudo apt-get upgrade -y
-
-sudo apt install git -y
-
-git clone https://github.com/STATION-I/staicoin-blockchain.git
-
-cd staicoin-blockchain
-
-sh install.sh
-
-. ./activate
-
 sh install-timelord.sh
+```
 
-# With this command you check if the timelord is giving a signal it will give you a actual ips
+# Benchmarking
+
+You can see how fast yours is per thread with:
+
+```
 ./vdf_bench square_asm 40000
 ```
 
+# Configuration
 
-Now we have to edit `config.yaml` in the ~/.staicoin/ directory
+You may want to change the number of processes the timelord will utilize. The setting for it is under `timelord_launcher` > `process_count`. For example, if you have an 8 core/16 thread CPU and want to utilize the whole thing, set `process_count` to `8`, and all 16 hardware threads will be used.
 
-In the full node section set 'send_uncompact_interval' from 0 to 300
+# Starting and Stopping
 
- `send_uncompact_interval: 300`
+To start the timelord, run:
 
-Check in the timelord section that you staicoin doesn't run in 'sanitizer_mode'
+```
+stai start timelord
+```
 
-`false sanitizer_mode: false`
+To stop the timelord without stopping the full node, run:
 
-Change your `log_level` from : `WARNING` to `INFO`
+```
+stai stop timelord-only
+stai stop timelord-launcher-only
+```
 
-You know it is working if you see `VDF Client: Sent proof` in your logs at INFO level.
+# Bluebox Timelord
+
+A bluebox timelord compacts random proofs so that they take up less space, therefore reducing the space taken up by the blockchain database. To run a bluebox instead, make the following changes to `config.yaml`:
+
+* Under `timelord`, set `bluebox_mode` to `True`.
+* Under `full_node`, set `send_uncompact_interval` to a value greater than 0. This is the interval in seconds the full node will send uncompacted proofs to the bluebox timelord. A value of `300` is recommended.
+
+Once, that's done, starting the timelord will cause it to run as a bluebox.
+
+## Monitoring
+
+To see if your bluebox is working, set `log_level` to `INFO`. The bluebox will log `VDF Client: Sent proof` for every compacted proof it sends out. You can count the number of logged proof compactions by running `grep "Sent proof" ~/.stai/mainnet/log/debug.log | wc -l`.
+
+# Running Both Timelords
+
+Chia and forks like STAI don't officially support running both timelords on the same system, but it should be possible in theory. This method requires a separate mainnet directory. We'll use `~/.stai/bluebox` for our example. It is assumed the full node, regular timelord and other services like the farmer, harvester and wallet are started in the usual manner.
+
+1. You will need a separate terminal session for the bluebox timelord. This could be another terminal window/tab or a `tmux` session.
+2. Run `export STAI_ROOT=$HOME/.stai/bluebox`. This will only apply to the current terminal session.
+3. In the same terminal session, enter the virtual environment.
+4. Run `stai init` to generate the bluebox's mainnet folder.
+5. In the newly generated `config.yaml`, in addition to the usual changes required for a bluebox, make the following port changes:
+    1. `daemon_port` to something unused.
+    2. `timelord` > `port` to something unused.
+6. Start the timelord with:
+
+```
+stai start timelord-launcher-only
+stai start timelord-only
+```
+
+7. To stop the timelord, run the following commands in the same terminal session:
+
+```
+stai stop timelord-only
+stai stop timelord-launcher-only
+```
+
+The next time you want to start the bluebox, simply repeat steps 1, 2, 3, 6 and 7.
