@@ -1,6 +1,10 @@
-## Install with Standard Installer
+# Attention
 
-### Windows
+This wiki page is in the middle of revision. Consider joining [the official STAI Discord server](https://discord.gg/vgf6XUFYnr) for support in the meantime.
+
+# Install with Standard Installer
+
+## Windows
 
 Download and Run: https://github.com/STATION-I/stai-blockchain/releases/download/1.3.0/StaiSetup-1.3.0.exe
 
@@ -13,7 +17,7 @@ The software is still relatively new and it always takes time for Microsoft to a
 
 `%localappdata%\stai-blockchain\app-1.2.2\resources\app.asar.unpacked\daemon\`
 
-### MacOS
+## MacOS
 
 **Download and Install the .dmg installer and start stai**
 
@@ -23,25 +27,26 @@ https://github.com/STATION-I/stai-blockchain/releases/download/1.3.0/Stai-1.3.0.
 
 `/Applications/stai.app/Contents/Resources/app.asar.unpacked/daemon/`
 
-### Ubuntu/Debian
+## Ubuntu/Debian
 
-Download and install the .deb installer and start stai-blockchain**
+Download one of the following .deb packages:
 
-https://github.com/STATION-I/stai-blockchain/releases/download/1.3.0/stai-blockchain_1.3.0_amd64.deb
+* GUI + CLI: https://github.com/STATION-I/stai-blockchain/releases/download/1.3.0/stai-blockchain_1.3.0_amd64.deb
+* CLI Only: https://github.com/STATION-I/stai-blockchain/releases/download/1.3.0/stai-blockchain-cli_1.3.0-1_amd64.deb
 
-**You can also use STAI with CLI. Just start the stai binary in your shell. You can find the binary at:**
+Run `dpkg -i <path to package>.deb` to install STAI from the downloaded package.
 
-`/lib/stai-blockchain/resources/app.asar.unpacked/daemon/`
+You can also start STAI from the command-line: `stai start farmer-no-wallet`
 
-## Install from Source
+# Install from Source
 ```
-#You will only need to run these commands once on your system.
+##You will only need to run these commands once on your system.
 
 sudo apt update
 sudo apt upgrade -y
 sudo apt install -y git
 
-# Everything else from here needs to be run every time you install STAI.
+## Everything else from here needs to be run every time you install STAI.
 
 git clone https://github.com/STATION-I/stai-blockchain #You may specify "-b latest" at the end if you don't care about bleeding edge updates.
 cd stai-blockchain
@@ -51,11 +56,11 @@ sh install.sh
 
 stai init --fix-ssl-permissions #The option at the end isn't required for regenerating .stai and .stai_keys after installation is already complete.
 
-# To install the GUI, run this while still inside of the virtual environment.
+## To install the GUI, run this while still inside of the virtual environment.
 
 sh install-gui.sh
 
-#Start the GUI with this command. This will start up all the relevant components of STAI as well, depending on which mode you chose.
+## Start the GUI with this command. This will start up all the relevant components of STAI as well, depending on which mode you chose.
 
 bash start-gui.sh
 ```
