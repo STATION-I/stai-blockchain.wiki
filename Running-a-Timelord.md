@@ -59,14 +59,14 @@ Chia and forks like STAI don't officially support running both timelords on the 
 5. In the newly generated `config.yaml`, in addition to the usual changes required for a bluebox, make the following port changes:
     1. `daemon_port` to something unused.
     2. `timelord` > `port` to something unused.
-6. Start the timelord with:
+6. Start the bluebox with:
 
 ```
 stai start timelord-launcher-only
 stai start timelord-only
 ```
 
-7. To stop the timelord, run the following commands in the same terminal session:
+7. To stop the bluebox, run the following commands in the same terminal session:
 
 ```
 stai stop timelord-only
