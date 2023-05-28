@@ -57,8 +57,8 @@ Chia and forks like STAI don't officially support running both timelords on the 
 3. In the same terminal session, enter the virtual environment.
 4. Run `stai init` to generate the bluebox's mainnet folder.
 5. In the newly generated `config.yaml`, in addition to the usual changes required for a bluebox, make the following port changes:
-    1. `daemon_port` to something unused.
-    2. `timelord` > `port` to something unused.
+   1. `daemon_port` to something unused.
+   2. `timelord` > `port` to something unused.
 6. Start the bluebox with:
 
 ```
