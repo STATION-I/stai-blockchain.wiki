@@ -39,10 +39,12 @@ Run `dpkg -i <path to package>.deb` to install STAI from the downloaded package.
 You can also start STAI from the command-line: `stai start farmer-no-wallet`
 
 # Install from Source
-```
-##You will only need to run these commands once on your system.
 
-sudo apt update
+These instructions are for Debian/Ubuntu-based systems, but it should be possible on other Linux distros, Mac OS and Windows as well.
+
+```
+## You will only need to run these commands once on your system.
+
 sudo apt upgrade -y
 sudo apt install -y git
 
