@@ -37,7 +37,7 @@ stai stop timelord-launcher-only
 
 # Bluebox Timelord
 
-A bluebox timelord compacts random proofs so that they take up less space, therefore reducing the space taken up by the blockchain database. To run a bluebox instead, make the following changes to `config.yaml`:
+A bluebox timelord compacts random proofs so that they take up less space, therefore reducing the space taken up by the blockchain database on many peers' nodes. To run a bluebox instead, make the following changes to `config.yaml`:
 
 * Under `timelord`, set `bluebox_mode` to `True`.
 * Under `full_node`, set `send_uncompact_interval` to a value greater than 0. This is the interval in seconds the full node will send uncompacted proofs to the bluebox timelord. A value of `300` is recommended.
